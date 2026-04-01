@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>베이커리 타겟 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="info-panel">
+            <div class="score-board">Score: <span id="score">0</span></div>
+            <div class="timer">Time: <span id="time">15</span>s</div>
+        </div>
+        
+        <div id="game-canvas">
+            <div id="start-screen">
+                <h1>Bakery Catch!</h1>
+                <p>빵들을 클릭해서 점수를 얻으세요!<br>식빵(🍞)은 <strong>+10점</strong> 보너스!</p>
+                <button id="start-btn">게임 시작</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
